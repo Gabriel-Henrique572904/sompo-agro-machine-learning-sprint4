@@ -120,8 +120,15 @@ Machine Learning & Modeling
 ├── Evidências
 ├── Notebook
 │   └── Sprint3_Machine_Learning_SompoAgro.ipynb
+├── .gitignore
 └── README.md
 ```
+## Modelo exportado
+
+O pipeline final foi exportado localmente no formato `.joblib` para integração com o MVP desenvolvido em Computational Thinking with Python.
+
+Por se tratar de um artefato binário gerado automaticamente, o arquivo não é versionado neste repositório. A célula localizada no final do notebook permite reproduzir e baixar o modelo treinado.
+
 
 ## Como executar
 
